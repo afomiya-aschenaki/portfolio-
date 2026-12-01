@@ -11,7 +11,11 @@ Dark #22313f (text)
 Accent hsl(37, 91%, 55%) (orange)
 Light #f4f6f9 (page background)
 */
+* {
+    box-sizing: border-box;
+}
 body {
+margin: 0;
 background-color: #A9E5BB;
 color: #22313f;
 font-family: 'Roboto Slab', Arial, sans-serif;
@@ -151,4 +155,18 @@ tbody tr:nth-child(even) {
 
 a[href$=".html"]::after {
     content: " →";
+}
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
 }
