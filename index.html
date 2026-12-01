@@ -9,8 +9,7 @@
 <title>Afomiya Aschenaki | Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
-rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
  <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
@@ -26,8 +25,10 @@ rel="stylesheet">
      width="170"
      height="180">
 <p>Software Engineering Student</p>
-<p>Software Engineering student and aspiring web developer.</p>
-<button type="button"
+<p class="tagline">
+    Software Engineering student and aspiring web developer.
+</p>
+<button type="button" class="btn"
     onclick="document.getElementById('hireDialog').showModal()">
     Hire me
 </button>
@@ -262,7 +263,7 @@ int main() {
         </tr>
         <!-- Year 2: Semester I -->
         <tr>
-            <th rowspan="2">Year 2</th>
+            <th rowspan="4">Year 2</th>
             <td rowspan="2">Semester I</td>
             <td>Data Structures &amp; Algorithms</td>
             <td>5</td>
@@ -272,6 +273,17 @@ int main() {
             <td>fundamental programming II</td>
             <td>3</td>
             <td>A</td>
+        </tr>
+        <tr>
+            <td rowspan="2">semester ||</td>
+            <td>probabilty and statistics</td>
+            <td>3</td>
+            <td>B+</td>
+        </tr>
+        <tr>
+            <td>data communication</td>
+            <td>4</td>
+            <td>B</td>
         </tr>
     </tbody>
     <tfoot>
@@ -394,8 +406,8 @@ int main() {
 <input type="checkbox" id="copy" name="copy" value="yes">
 <label for="copy">Send me a copy of this message</label>
 </fieldset>
-<button type="submit">Send Message</button>
-<button type="reset">Clear</button>
+<button type="submit" class="btn">Send Message</button>
+<button type="reset" class="btn btn-secondary">Clear</button>
 </form>
 </main>
 <footer>
