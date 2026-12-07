@@ -207,6 +207,7 @@ aside {
 }
 
 .card {
+    position: relative;
     padding: 1rem 1.5rem;
     margin: 1rem 0;
     border: 1px solid #7893ba;
@@ -275,19 +276,18 @@ header h1 {
 header .tagline {
     color: rgba(255, 255, 255, 0.85);
 }
-
-header nav a:link,
-header nav a:visited {
-    color: rgb(144, 205, 207);
-    border-color: rgba(154, 118, 118, 0.6);
+nav a:link,
+nav a:visited {
+    color: rgb(133, 172, 170);
+    border-color: rgba(133, 163, 177, 0.6);
 }
 
-header nav a:hover {
-    background-color: rgba(49, 28, 28, 0.15);
+nav a:hover {
+    background-color: rgba(147, 171, 71, 0.15);
 }
 
 header .btn {
-    background-color: hsl(37, 91%, 55%);
+    background-color: hsl(166, 35%, 58%);
      background-image: none;
     color: #22313f;
 }
@@ -331,4 +331,69 @@ background-color: #30475d;
 color: #ec9bdd;
 padding: 1rem;
 overflow: auto;
+}
+.intro-audio {
+    float: left;
+    margin: 0 0 1rem 1rem;
+}
+body > nav {
+    position: sticky;
+    top: 0;
+    background-color: #2f5656;
+    text-align: center;
+    padding: 0.5rem;
+}
+a.back-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: hsl(170, 86%, 59%);
+    color: #22313f;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+}
+.card {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 1rem;
+}
+body > nav {
+    z-index: 100;
+}
+a.back-to-top {
+    z-index: 100;
+}
+.thanks-page {
+    position: relative;
+    min-height: 60vh;
+}
+
+.thanks-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 420px;
+    padding: 2rem;
+     background-image: radial-gradient(
+        circle at top left,
+        #b770a3,
+        rgb(137, 227, 205) 70%
+    );
+    border: 1px solid #865d24;
+    text-align: center;
+}
+nav a:hover {
+    position: relative;
+    top: -3px;
 }
